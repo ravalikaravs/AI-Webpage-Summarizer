@@ -36,7 +36,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/ai-summarizer",
+        "https://ai-webpage-backend.onrender.com/ai-summarizer",
         {
           method: "POST",
           headers: {
