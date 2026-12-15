@@ -2,6 +2,12 @@
 
 PageMind is an AI-powered web application that converts lengthy webpage content into clear, concise summaries. Users simply enter a webpage URL, and the application extracts its content and generates a summary using Google's Gemini AI.
 
+## Live Demo
+
+**Frontend:** https://ai-webpage-summarizer.netlify.app/
+
+**Backend API:** https://ai-webpage-backend.onrender.com/ai-summarizer
+
 ## Features
 
 - Summarizes webpage content using Gemini AI.
@@ -30,6 +36,10 @@ PageMind is an AI-powered web application that converts lengthy webpage content 
 **AI Integration**
 - Google Gemini Developer API
 
+**Deployment**
+- Netlify – Frontend
+- Render – Backend
+
 ## Project Structure
 
 ```text
@@ -52,18 +62,38 @@ AI-Webpage-Summarizer/
 ## Backend Setup
 
 1. Clone the repository.
-2. Open the backend Spring Boot project.
-3. Configure your Gemini API key as an environment variable named `GEMINI_API_KEY`.
-4. Make sure the backend application is configured to read the key from this environment variable.
-5. Run the Spring Boot application.
+2. Navigate to the Spring Boot project directory:
 
-The backend runs on:
+```bash
+cd backend/aisummarizer/aisummarizer
+```
+
+3. Configure your Gemini API key as an environment variable named `GEMINI_API_KEY`.
+
+4. Run the Spring Boot application:
+
+```bash
+./mvnw spring-boot:run
+```
+
+On Windows, use:
+
+```bash
+mvnw.cmd spring-boot:run
+```
+
+The backend runs at:
 
 `http://localhost:8080`
 
 ## Frontend Setup
 
-1. Navigate to the frontend directory.
+1. Navigate to the frontend directory:
+
+```bash
+cd frontend
+```
+
 2. Install dependencies:
 
 ```bash
@@ -76,7 +106,7 @@ npm install
 npm run dev
 ```
 
-The frontend runs on:
+The frontend runs at:
 
 `http://localhost:5173`
 
@@ -114,7 +144,11 @@ The backend requires the following environment variable:
 6. The backend returns the summary to the frontend.
 7. The frontend displays the result.
 
-## Author
+## Deployment
+
+- The frontend is deployed on Netlify.
+- The backend is deployed on Render.
+- The Gemini API key is configured as an environment variable on the backend.
 
 ## Author
 
